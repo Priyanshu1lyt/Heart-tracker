@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "heart_coordinate_tracker",
+  "version": "${version}",
+  "name": "Heart Coordinate Tracker",
+  "description": "Saves your first X/Y/Z after joining a server and keeps a 5-hour history. Press H to view.",
+  "authors": ["NotHeartYT"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.heart.coordinates.HeartCoordinateTracker"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
